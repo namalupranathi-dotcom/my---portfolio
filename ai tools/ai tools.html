@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Personal Portfolio</title>
+
+    <link rel="stylesheet" href="ai tools.css">
+</head>
+
+<body>
+
+<div class="portfolio">
+
+    <h1>My Personal Portfolio</h1>
+    <p class="subtitle">Welcome to My Portfolio Website</p>
+
+    <form id="portfolioForm">
+
+        <div class="profile">
+            <img id="preview"
+            src="https://via.placeholder.com/150"
+            alt="Profile Picture">
+
+            <label>Upload Profile Picture</label>
+            <input type="file" id="photo"
+            accept="image/*" required>
+        </div>
+
+        <h2>Personal Details</h2>
+
+        <input type="text" id="name"
+        placeholder="Enter Your Full Name" required>
+
+        <input type="text" id="address"
+        placeholder="Enter Your Address" required>
+
+        <input type="email" id="email"
+        placeholder="Enter Your Email">
+
+        <input type="tel" id="phone"
+        placeholder="Enter Your Phone Number">
+
+        <h2>About Me</h2>
+
+        <textarea id="about" rows="4"
+        placeholder="Write about yourself"></textarea>
+
+        <h2>My Hobbies</h2>
+
+        <textarea id="hobbies" rows="3"
+        placeholder="Reading, Music, Travelling, Sports"></textarea>
+
+        <h2>Technical Skills</h2>
+
+        <textarea id="skills" rows="4"
+        placeholder="HTML, CSS, JavaScript, Python, Java"></textarea>
+
+        <button type="submit">Create My Portfolio</button>
+
+    </form>
+
+    <div class="result" id="result">
+
+        <h1>My Portfolio Details</h1>
+
+        <div class="result-profile">
+            <img id="resultPhoto" alt="My Profile">
+            <h2 id="resultName"></h2>
+        </div>
+
+        <p><b>Address:</b> <span id="resultAddress"></span></p>
+        <p><b>Email:</b> <span id="resultEmail"></span></p>
+        <p><b>Phone:</b> <span id="resultPhone"></span></p>
+        <p><b>About Me:</b> <span id="resultAbout"></span></p>
+        <p><b>Hobbies:</b> <span id="resultHobbies"></span></p>
+        <p><b>Technical Skills:</b> <span id="resultSkills"></span></p>
+
+        <button onclick="window.print()">Download / Print Portfolio</button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
